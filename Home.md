@@ -6,3 +6,5 @@ You can Invite the bot here : [Invite link](https://discordapp.com/oauth2/author
 
 ## _How can I suggest new features?_
 You can post comment with ideas or create an issue if you have any problem. 
+
+## [Command List]()
