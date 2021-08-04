@@ -4,7 +4,7 @@
 
 # SpyroBot
 
-[Command List]()
+[Command List](https://github.com/Bat-Husky/SpyroBot/wiki/Command-List)
 
 ## Commands details
 
