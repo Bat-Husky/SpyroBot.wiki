@@ -1,0 +1,1 @@
+© Bat-Husky 2021. Details of permissions can be found in the [license](https://github.com/Bat-Husky/SpyroBot/blob/master/LICENSE).
