@@ -8,10 +8,10 @@
 
 ## Commands details
 
-### Moderation
+### [General](https://github.com/Bat-Husky/SpyroBot/wiki/General)
 
-[Warn]()
+### [Useless](https://github.com/Bat-Husky/SpyroBot/wiki/Useless)
 
-### Voice
+### [Moderation](https://github.com/Bat-Husky/SpyroBot/wiki/Moderation)
 
-[Play]()
+### [Voice](https://github.com/Bat-Husky/SpyroBot/wiki/Voice)
