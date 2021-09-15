@@ -29,7 +29,7 @@
 [`$Kick`]() : $Kick <@user> <br>
 [`$Warn`]() : $Warn <@user> <reason> <br>
 [`$Infractions`]() : $Infractions <@user> <br>
-[`$Clear`]() : $Clear <amount> ; max 100
+[`$Clear`]() : $Clear <amount> ; max 100 <br>
 [`$Report`]() : $Report <user> <reason> ; (everyone) <br>
 [`$LogsChannel`]() : $LogsChannel <id or name> ; défini le channel des logs. <br>
 
