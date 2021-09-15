@@ -4,7 +4,9 @@
 
 # SpyroBot
 
-[Command List](https://github.com/Bat-Husky/SpyroBot/wiki/Command-List)
+### [Changelogs](https://github.com/Bat-Husky/SpyroBot/wiki/Changelogs)
+
+### [Command List](https://github.com/Bat-Husky/SpyroBot/wiki/Command-List)
 
 ## Commands details
 
